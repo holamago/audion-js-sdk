@@ -12,7 +12,7 @@ async function main() {
   const flowName = process.env.AUDION_FLOW_NAME ?? "audion_vu";
   const inputUrl =
     process.env.AUDION_INPUT_URL ??
-    "https://www.youtube.com/watch?v=w3HrpxtvHxs";
+    "https://www.youtube.com/link/to/your/video";
 
   console.log("[audion] 요청 시작");
   console.log("  flow     :", flowName);
